@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Productos - T.O.L.I</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header>
+        <h1>T.O.L.I</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="carrito.html">Carrito 🛒 (<span id="contador">0</span>)</a>
+        </nav>
+    </header>
+
+    <section class="productos"> 
+        <div class="card"> 
+            <h3>Trompeta SONY Control Remoto</h3> 
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQgURmtDEnwtXCt5OaqrL-J-x11LVqZanUt2PsFB54A30WwGSwBfEOET-4M853d4Ni4kO9-gAYu5-q8I7NUyMHl8JP969VgIFG2l-wIr1ldxovkgAXqqNfvng">
+            <p>$169.000</p> 
+            <button onclick="agregarProducto('Trompeta SONY', 169000)">Agregar</button> 
+        </div>
+
+        <div class="card"> 
+            <h3>Bloque de Comandos</h3> 
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa7mJ8UOie-mISemiPDgeEjc-53it_hBaNfA&s">
+            <p>$125.100</p> 
+            <button onclick="agregarProducto('Bloque de Comandos', 125100)">Agregar</button> 
+        </div>
+
+        <div class="card">
+            <h3>Linterna con Cuchara</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAAs8tClcWGbxSED5RW8Pt2Hm_dW0vNh76ng&s">
+            <p>$35.000</p>
+            <button onclick="agregarProducto('Linterna con Cuchara', 35000)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <h3>Acelerador Partículas Yamaha</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBknQqiGmfkXtn1KgOzd7XX2Zm-z-ZXzjMnA&s">
+            <p>$4.500.000</p>
+            <button onclick="agregarProducto('Acelerador Yamaha', 4500000)">Agregar</button>
+        </div>
+
+        <div class="card">
+            <h3>Mano Biónica para Zurdos</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaFrh-PGB15oYg5K7jR1ZvWFWHyx7bYcvCDw&s">
+            <p>$67.000</p>
+            <button onclick="agregarProducto('Mano Biónica', 67000)">Agregar</button>
+        </div>
+    </section>
+
+    <script src="JS/scrip.js"></script>
+</body>
+</html>

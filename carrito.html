@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tu Carrito - T.O.L.I</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Mi Carrito</h1> 
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="carrito.html">Carrito 🛒 (<span id="contador">0</span>)</a>
+        </nav>
+    </header>
+
+    <main style="max-width: 800px; margin: 40px auto; padding: 20px;">
+        <div style="background: #1e1e1e; padding: 30px; border-radius: 15px;">
+            <ul id="listaCarrito"></ul> 
+            
+            <div class="total-container">
+                <strong>Total a pagar: $<span id="total">0</span></strong> 
+            </div>
+
+            <div style="margin-top: 30px; display: flex; gap: 10px;">
+                <button onclick="vaciarCarrito()" style="background: #444;">VACIAR CARRITO</button> 
+                <button onclick="alert('¡Compra realizada con éxito!')" style="background: green;">FINALIZAR COMPRA</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="JS/scrip.js"></script>
+</body>
+</html>
